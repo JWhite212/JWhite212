@@ -2,14 +2,13 @@
 
 # Jamie White
 
-### Software & Solutions Engineer · Backend · Full-stack · IoT
+### Software & Solutions Engineer · Contact centre and voice AI · Full-stack · Native macOS
 
-*Building reliable, well-designed software — from cloud APIs and full-stack web apps to embedded firmware and on-device AI.*
+*I build software that stays maintainable after the first release: contact centre solutions by day, and well-tested web, desktop and embedded projects outside of it.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jamie--white/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.jamiewhite.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jamie--white/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jamiecs@live.co.uk)
-![Location](https://img.shields.io/badge/United%20Kingdom-555555?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
@@ -17,128 +16,105 @@
 
 ## About
 
-I'm a Software & Solutions Engineer at **QVCCS**, working across backend services, full-stack applications, and system integrations. I hold an **MSc in Advanced Computer Science (Distinction)** and a **BSc (Hons) in Computer Science (2:1)** from the **University of Kent** — my MSc dissertation shipped *Snackless*, a Flutter behavioural-programme app used by real participants to complete a 30-day intervention.
+I'm a Software & Solutions Engineer at **QVCCS**, where I design and deliver contact centre solutions on **Genesys Cloud CX**: Architect call flows, data actions, voice AI agents, and the backend integrations that connect them to client systems.
 
-My work spans cloud platforms, mobile apps, IoT firmware, and increasingly on-device AI tooling. I care about clean architecture, sensible abstractions, comprehensive testing, and shipping software people actually use. Outside delivery work I sharpen technique through deliberate side projects — usually in unfamiliar stacks — and treat each one as a chance to raise the bar on quality and maintainability.
+Outside client work I build and ship my own products, usually in a stack I want to understand properly. The ones below share a shape: a real user-facing product, a test suite I trust, and architecture decisions I can still justify.
 
-> **Open to conversations** about Graduate / Junior Software Engineer roles where I can apply this breadth, work with thoughtful teams, and keep growing.
+I hold an **MSc in Advanced Computer Science (Distinction)** and a **BSc (Hons) in Computer Science** from the **University of Kent**.
 
----
-
-## Tech stack
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Frameworks & runtimes**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-**Data & infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-**Tools & platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+> Open to conversations about software engineering roles where I can take more ownership of production systems.
 
 ---
 
 ## Featured projects
 
-### [context-recall](https://github.com/JWhite212/context-recall)
-*Privacy-first Teams transcription & AI summaries on macOS.*
+### [SignalLadder](https://github.com/JWhite212/SignalLadder) · native macOS, Swift
 
-A lightweight macOS daemon that records Microsoft Teams meetings, transcribes them locally with Whisper, and produces structured summaries via Claude or Ollama — fully offline-capable. Includes speaker diarisation, Notion / Obsidian export, and a clean YAML schema for downstream tooling.
+**Hear the one alert that matters.** A menu-bar app for people on call. It reads notification banners through the Accessibility API, checks each against your rules, and sounds or speaks only for the ones that match. Unacknowledged alerts escalate through a ladder of tiers, ending in a Shortcut that can reach your phone.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Whisper](https://img.shields.io/badge/-Whisper-412991?style=flat-square)
-![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square)
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square)
-![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
+- Shipped as a **signed and notarised release (v1.3.0)**, installable with Homebrew
+- Self-checking capture: the app sends itself a test banner on a timer and reports when it can no longer read
+- Makes no network connection of its own; privacy model documented
+- Over 3,500 tests, with CI on every change
 
-[`View repository →`](https://github.com/JWhite212/context-recall)
+`Swift 6` `SwiftUI` `AppKit` `Accessibility API` `AVFoundation`
 
----
-
-### [medication-tracker](https://github.com/JWhite212/medication-tracker)
-*Adherence analytics for daily dosing.*
-
-A modern SvelteKit 5 full-stack app for logging doses and tracking adherence over time. PostgreSQL on Neon with Drizzle ORM and Lucia auth; an analytics dashboard surfaces 90-day heatmaps and hourly distribution patterns. End-to-end tested with Vitest and Playwright, deployed on Vercel.
-
-![SvelteKit](https://img.shields.io/badge/-SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Drizzle](https://img.shields.io/badge/-Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![Lucia](https://img.shields.io/badge/-Lucia-7B68EE?style=flat-square)
-![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-
-[`View repository →`](https://github.com/JWhite212/medication-tracker) · [`Live site ↗`](https://medication-tracker.jamiewhite.site/)
+[Repository](https://github.com/JWhite212/SignalLadder) · [Latest release](https://github.com/JWhite212/SignalLadder/releases/latest)
 
 ---
 
-### [Portfolio-Website](https://github.com/JWhite212/Portfolio-Website)
-*Personal site, brutalist design, long-form case studies.*
+### [MedTracker](https://github.com/JWhite212/medication-tracker) · full-stack web, SvelteKit
 
-Next.js 16 portfolio with a distinctive brutalist visual identity, Framer Motion micro-interactions, Server Actions for the contact form (via Resend), generated Open Graph images, and accessibility-first semantics. Hosts case studies that walk through the technical decisions behind each project.
+**Fast dose logging with honest adherence analytics.** A server-first SvelteKit 5 app on Postgres with one-tap logging, live time-since counters, refill forecasting, reminders by push and email, and a clinician-ready PDF export.
 
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/-Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+- Timezone-correct throughout: one wall-clock resolver handles DST gaps and overlaps, tested against the awkward zones (Lord Howe, Chatham, Godthab)
+- Concurrency-safe stock and dose writes with explicit lock ordering, tested against a real Postgres engine (PGlite)
+- Security work treated as part of delivery: 2FA, rate-limit policy table, audited preference writes, re-authentication on destructive actions
+- Several thousand unit and database tests, plus Playwright journeys with accessibility checks
 
-[`View repository →`](https://github.com/JWhite212/Portfolio-Website) · [`Live site ↗`](https://portfolio.jamiewhite.site/)
+`SvelteKit 5` `TypeScript` `PostgreSQL` `Drizzle ORM` `Vitest` `Playwright` `Vercel`
 
----
-
-### [Automatic IoT Plant Watering System](https://github.com/JWhite212/Automatic-IOT-Plant-Watering-System)
-*Embedded ML and PID control for autonomous plant care.*
-
-An Arduino / ESP32 system using real-time environmental sensors, lightweight on-device ML classification (logistic regression, KNN), and a PID control loop to keep soil moisture in a target band. Includes a live dashboard, mobile alerts, and documented hardware build instructions.
-
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat-square)
-
-[`View repository →`](https://github.com/JWhite212/Automatic-IOT-Plant-Watering-System)
+[Repository](https://github.com/JWhite212/medication-tracker) · [Live demo](https://medication-tracker.jamiewhite.site/) · [Case study](https://github.com/JWhite212/medication-tracker/blob/main/docs/case-study.md)
 
 ---
 
-## GitHub activity
+### [Context Recall](https://github.com/JWhite212/context-recall) · local-first desktop AI, Python and Tauri
+
+**A meeting assistant that never leaves your Mac.** Detects Teams calls, captures system and microphone audio on separate streams, transcribes on-device with MLX Whisper, and produces structured notes with decisions and action items through Ollama or Claude.
+
+- Python daemon with an embedded FastAPI server, wrapped in a Tauri 2 and React desktop app with live streaming transcript
+- Speaker diarisation and voice recognition, full-text and semantic search (SQLite FTS5 and sqlite-vec)
+- Post-meeting rules engine, custom LLM insights, Obsidian and Notion export
+- Developer ID signing and notarisation pipeline; around 1,400 Python tests
+
+`Python` `FastAPI` `MLX Whisper` `Tauri 2` `React` `TypeScript` `SQLite`
+
+[Repository](https://github.com/JWhite212/context-recall)
+
+---
+
+### Snackless · mobile, Flutter
+
+**A 30-day audio coaching programme, in beta on TestFlight and Google Play.** Day-gated content, resumable background playback and offline-first daily tracking behind a subscription boundary. Feature-first architecture with a pure-Dart domain layer and BLoC state.
+
+`Flutter` `Dart` `BLoC` `Dio` `Hive` `Firebase`
+
+[Case study](https://portfolio.jamiewhite.site/projects/snackless)
+
+---
+
+### More
+
+| Project | What it is |
+| --- | --- |
+| [Portfolio-Website](https://github.com/JWhite212/Portfolio-Website) | Next.js 16 portfolio with long-form case studies for every project above. [Live site](https://portfolio.jamiewhite.site/) |
+| [Automatic IoT Plant Watering System](https://github.com/JWhite212/Automatic-IOT-Plant-Watering-System) | ESP32 firmware with on-device ML classification and a PID loop holding soil moisture in a target band |
+
+---
+
+## Toolbox
+
+**At work:** Genesys Cloud CX (Architect, data actions, routing), voice AI (ElevenLabs, Azure Speech, Deepgram), n8n, REST integrations, SIP telephony
+
+**Languages:** TypeScript, Python, Swift, Dart, C++, SQL
+
+**Web and mobile:** SvelteKit, Next.js, React, Flutter, Tailwind CSS, Tauri
+
+**Data and platform:** PostgreSQL, SQLite, Drizzle ORM, Firebase, Vercel, GitHub Actions
+
+**Embedded:** ESP32, PlatformIO, MQTT
+
+---
+
+## Currently
+
+- Shipping **SignalLadder** releases: sturdier crash recovery for sounds and rules
+- Tightening **MedTracker**'s analytics windows and dashboard customisation
+- Building voice AI agents and Genesys Cloud integrations for contact centre clients
+
+---
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=JWhite212&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JWhite212&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=JWhite212&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=JWhite212&theme=tokyonight&no-frame=true&column=7&margin-w=8" alt="GitHub trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JWhite212&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JWhite212/JWhite212/output/github-contribution-grid-snake-dark.svg" />
@@ -146,24 +122,4 @@ An Arduino / ESP32 system using real-time environmental sensors, lightweight on-
   <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/JWhite212/JWhite212/output/github-contribution-grid-snake.svg" />
 </picture>
 
-[![wakatime](https://wakatime.com/badge/user/018ce40b-0939-4ca9-9936-b8700fec78e0.svg)](https://wakatime.com/@018ce40b-0939-4ca9-9936-b8700fec78e0)
-
 </div>
-
----
-
-## Currently
-
-- Building **context-recall** — improving speaker diarisation accuracy and shipping richer Obsidian / Notion export workflows.
-- Deepening **Spring Boot** and **clean architecture** patterns to round out my JVM backend toolkit.
-- Exploring **native macOS tooling** and **on-device AI** workflows for productivity software.
-
----
-
-## Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jamie--white/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.jamiewhite.site/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jamiecs@live.co.uk)
-
-<sub>Thanks for stopping by.</sub>
